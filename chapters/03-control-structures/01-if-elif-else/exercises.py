@@ -1,7 +1,9 @@
 def classify_score(score):
     """Return 'pass' if score >= 50, otherwise 'fail'."""
-    # TODO: write an if/else
-    pass
+    if score >= 50:
+        return "pass"
+    else:
+        return "fail"
 
 
 def label_quality(confidence):
@@ -10,12 +12,18 @@ def label_quality(confidence):
     - 'medium' if confidence >= 0.7
     - 'low' otherwise
     """
-    # TODO: write an if/elif/else
-    pass
+    if confidence >= 0.9:
+        return "high"
+    elif confidence >= 0.7:
+        return "medium"
+    else:
+        return "low"
 
 
 def is_valid_label(label):
     """Return True if label is 'positive', 'negative' or 'neutral',
     otherwise False."""
-    # TODO: use if with `in` or with `or`
-    pass
+    if label in ("positive", "negative", "neutral"):
+        return True
+    else:
+        return False
