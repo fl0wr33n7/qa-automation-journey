@@ -1,7 +1,7 @@
-# Lecția 1: if / elif / else
+# Lesson 1: if / elif / else
 
-Programul ia decizii: verifică o condiție și execută un bloc de cod
-doar dacă condiția e adevărată.
+Programs make decisions: they check a condition and run a block of code
+only if the condition is true.
 
 ```python
 age = 20
@@ -13,18 +13,18 @@ else:
     print("child")
 ```
 
-Reguli:
-- Condiția se termină cu `:`
-- Codul din bloc e indentat cu 4 spații
-- `elif` = "altfel, dacă" — se verifică doar dacă primul `if` e fals
-- `else` prinde tot ce rămâne
-- Se execută UN SINGUR bloc: primul a cărui condiție e adevărată
+Rules:
+- The condition ends with `:`
+- The code in the block is indented with 4 spaces
+- `elif` = "else if" — it is only checked if the first `if` is false
+- `else` catches everything that is left
+- Only ONE block runs: the first one whose condition is true
 
-Greșeala clasică: `=` (atribuire) în loc de `==` (comparație).
+Classic mistake: `=` (assignment) instead of `==` (comparison).
 
-## Cum lucrezi
+## How to work
 
-1. Citește teoria de mai sus.
-2. Deschide `exercises.py` și completează cele trei funcții.
-3. Rulează `pytest` în acest folder.
-4. Când toate testele trec, lecția e gata — fă commit și push.
+1. Read the theory above.
+2. Open `exercises.py` and complete the three functions.
+3. Run `pytest` in this folder.
+4. When all tests pass, the lesson is done — commit and push.

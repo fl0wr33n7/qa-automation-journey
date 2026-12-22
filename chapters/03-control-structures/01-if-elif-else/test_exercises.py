@@ -19,5 +19,5 @@ def test_label_quality():
 def test_is_valid_label():
     assert is_valid_label("positive") is True
     assert is_valid_label("neutral") is True
-    assert is_valid_label("pozitiv") is False
+    assert is_valid_label("positiv") is False
     assert is_valid_label("") is False

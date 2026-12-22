@@ -1,21 +1,21 @@
 def classify_score(score):
-    """Returnează 'pass' dacă score >= 50, altfel 'fail'."""
-    # TODO: scrie un if/else
+    """Return 'pass' if score >= 50, otherwise 'fail'."""
+    # TODO: write an if/else
     pass
 
 
 def label_quality(confidence):
-    """Returnează:
-    - 'high' dacă confidence >= 0.9
-    - 'medium' dacă confidence >= 0.7
-    - 'low' altfel
+    """Return:
+    - 'high' if confidence >= 0.9
+    - 'medium' if confidence >= 0.7
+    - 'low' otherwise
     """
-    # TODO: scrie un if/elif/else
+    # TODO: write an if/elif/else
     pass
 
 
 def is_valid_label(label):
-    """Returnează True dacă label este 'positive', 'negative' sau 'neutral',
-    altfel False."""
-    # TODO: folosește if cu `in` sau cu `or`
+    """Return True if label is 'positive', 'negative' or 'neutral',
+    otherwise False."""
+    # TODO: use if with `in` or with `or`
     pass
